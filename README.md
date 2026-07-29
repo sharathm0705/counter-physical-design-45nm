@@ -164,7 +164,3 @@ The [`reports/`](reports/) directory contains Cadence Innovus verification logs:
 - **[`pin_check.txt`](reports/pin_check.txt)**: Confirms IO pin placement alignment along left/right core boundaries without overlaps.
 
 ---
-
-## 🧑‍💻 Author & Acknowledgments
-- **Design & Physical Implementation**: Sharath M
-- **Technology & Tools**: Cadence Innovus Implementation System, Cadence Genus, 45nm GSCLIB PDK.
